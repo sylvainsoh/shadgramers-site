@@ -15,7 +15,7 @@ HTML et CSS statiques, servis par nginx, sans étape de compilation.
 | `/guides` | `guides.html` (sommaire des guides) |
 | `/guides/<sujet>` | `guides/<sujet>.html` : règles détaillées, stratégie et conseils sur le SIPA |
 
-Aussi : `ads.txt` (Google AdSense, ne pas modifier sans raison), `robots.txt`, `sitemap.xml` (date `lastmod` à mettre à jour quand une page change).
+Aussi : `google615cf3adf0547be5.html` (validation de la Search Console de Google, à ne jamais supprimer : la propriété perdrait sa validation), `ads.txt` (Google AdSense, ne pas modifier sans raison), `robots.txt`, `sitemap.xml` (date `lastmod` à mettre à jour quand une page change).
 
 ## Mise en ligne
 
