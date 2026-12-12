@@ -1299,3 +1299,79 @@ table.points th:last-child {
   white-space: nowrap;
   border: 0;
 }
+
+/* ---------- Guides du SIPA ---------- */
+
+.bandeau-page .fil {
+  margin: 0 0 14px;
+  font-size: 0.95rem;
+  color: var(--rose-pale);
+}
+
+.bandeau-page .fil a {
+  color: var(--blanc);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.bandeau-page .fil a:hover {
+  text-decoration: underline;
+}
+
+/* Une carte citée dans le texte : noire ou rouge sur le blanc, blanche dans un encadré noir. */
+.texte .carte {
+  color: var(--texte);
+}
+
+.texte .carte.rouge {
+  color: var(--rouge);
+}
+
+.texte .encadre .carte {
+  color: var(--blanc);
+}
+
+.texte .encadre .carte.rouge {
+  color: var(--rouge-texte-sombre);
+}
+
+.texte .guides-liste {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+  margin: 0 0 1.6em;
+}
+
+.texte .guides-liste a {
+  display: block;
+  padding: 18px 20px;
+  border: 1px solid var(--ligne);
+  border-radius: var(--rayon);
+  color: var(--texte-doux);
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s var(--courbe);
+}
+
+.texte .guides-liste a:hover {
+  border-color: var(--rouge);
+  transform: translateY(-2px);
+}
+
+.texte .guides-liste strong {
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--titre);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--texte);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .texte .guides-liste a,
+  .texte .guides-liste a:hover {
+    transition: none;
+    transform: none;
+  }
+}

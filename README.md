@@ -12,6 +12,8 @@ HTML et CSS statiques, servis par nginx, sans étape de compilation.
 | `/a-propos` | `a-propos.html` |
 | `/contact` | `contact.html` |
 | `/confidentialite` | `confidentialite.html` |
+| `/guides` | `guides.html` (sommaire des guides) |
+| `/guides/<sujet>` | `guides/<sujet>.html` : règles détaillées, stratégie et conseils sur le SIPA |
 
 Aussi : `ads.txt` (Google AdSense, ne pas modifier sans raison), `robots.txt`, `sitemap.xml` (date `lastmod` à mettre à jour quand une page change).
 
@@ -28,3 +30,4 @@ Le dossier publié est la racine du dépôt. Tout fichier qui ne doit pas être 
 - Le nom s'écrit ShaDGramers (un seul M).
 - Les animations s'arrêtent quand le système demande moins de mouvement, et tout le contenu s'affiche sans le script.
 - Pas de bloc vide ni « en construction » : une telle page ne peut pas porter d'annonces.
+- Guides : texte original, jamais copié du site du jeu (sipa.shadgramers.com) ; chaque exemple de jeu vérifié contre les règles. Une carte se cite `<span class="carte">7&nbsp;♠</span>` (`carte rouge` pour ♥ et ♦). Un nouveau guide va dans `guides/`, dans le sommaire `guides.html`, dans « À lire aussi » d'autres guides et dans `sitemap.xml`.
